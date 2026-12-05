@@ -1,0 +1,6 @@
+TRUNG TÂM ỨNG DỤNG V1.0 GLASS
+1. Giải nén. Đưa toàn bộ index.html, manifest.webmanifest, sw.js và hai ảnh PNG lên cùng thư mục của một website HTTPS (ví dụ GitHub Pages hoặc Cloudflare Pages). Không đổi tên tệp. Với GitHub Pages: tạo repository, tải các tệp lên nhánh main, Settings > Pages > Deploy from a branch > main / root > Save. Không đưa dữ liệu học sinh hay bản sao lưu cá nhân lên repository.
+2. Mở URL website đã xuất bản. Bấm XẾP PHÒNG THI, dán URL Web App /exec, lưu. Tạo chức năng khác tùy ý (tối đa 500 mục). Các Web App mở ở cửa sổ/trang riêng và giữ cơ chế đăng nhập gốc.
+3. Windows: Chrome/Edge > menu > Cài đặt ứng dụng hoặc tạo lối tắt. macOS: Chrome hoặc Safari hỗ trợ Add to Dock. Android: Chrome > menu > Cài đặt/Thêm vào màn hình chính. iPhone: Safari > Chia sẻ > Thêm vào màn hình chính. Tùy phiên bản trình duyệt, tên mục có thể khác.
+4. Cấu hình lưu cục bộ theo trình duyệt/thiết bị. Dùng Sao lưu để xuất JSON, chuyển tệp riêng tư sang thiết bị khác rồi Khôi phục. Khôi phục thay toàn bộ danh sách sau xác nhận. Không có đồng bộ tự động hay phân quyền trung tâm trong bản này. Không lưu mật khẩu. Web App đích cần Internet.
+5. Khi nâng cấp giữ nguyên URL hosting; đổi tên CACHE trong sw.js khi cập nhật bộ tệp. Không xóa dữ liệu website nếu chưa sao lưu.
