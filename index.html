@@ -1,6 +1,23 @@
 <!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#e5f1fb"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="icon" href="icon-192.png"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"><title>TRUNG TÂM ỨNG DỤNG</title><style>
 *{box-sizing:border-box}body{margin:0;min-height:100vh;font:16px system-ui,sans-serif;color:#eaf5ff;background:radial-gradient(ellipse at 12% 5%,#1765c9 0,transparent 43%),radial-gradient(ellipse at 95% 45%,#0879ac 0,transparent 45%),linear-gradient(145deg,#06152f,#102d65 55%,#071c39) fixed}main{max-width:1180px;margin:auto;padding:24px}header{text-align:center;padding:34px 12px 26px}header img{width:88px;border-radius:24px;box-shadow:0 12px 36px #00102b99,0 0 35px #49baff55;border:1px solid #a6dcff}h1{font-size:clamp(25px,4vw,42px);margin:20px 0 8px;letter-spacing:.025em;text-shadow:0 4px 24px #56b8ff66}header p{color:#b8d9ff;margin:8px 0}p{line-height:1.5}button,input,select{font:inherit}button{cursor:pointer;border:1px solid #91c9ff66;border-radius:14px;padding:12px 16px;background:linear-gradient(145deg,#ffffff25,#ffffff0d);color:#edf7ff;transition:transform .18s,background .18s,box-shadow .18s}button:hover:not(:disabled){background:#4e9eff55;transform:translateY(-2px);box-shadow:0 8px 20px #00133355}button.primary{background:linear-gradient(135deg,#168bff,#2353dc);color:white;box-shadow:0 6px 22px #087aff55}button:disabled{opacity:.35;cursor:default}nav{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:16px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}.tile{border:1px solid #b1d8ff55;border-radius:24px;background:linear-gradient(145deg,#b4d9ff26,#5b9bdf12);box-shadow:0 18px 36px #00132c66,inset 0 1px 0 #ffffff33;backdrop-filter:blur(16px);padding:18px;min-width:0;transition:transform .2s,box-shadow .2s}.tile:hover{transform:translateY(-4px);box-shadow:0 22px 45px #00132c88,0 0 24px #36a9ff33}.launch{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:12px;width:100%;min-height:165px;background:none;border:0;overflow-wrap:anywhere}.launch strong{font-size:17px;letter-spacing:.02em}.symbol{font-size:42px;line-height:1.2;display:grid;place-items:center;width:82px;height:82px;background:linear-gradient(145deg,#e2f5ff,#80caff);border:1px solid #ffffffb0;border-radius:23px;box-shadow:0 10px 22px #001b4d66,inset 0 2px 5px #fff9;transition:transform .2s}.launch:hover .symbol{transform:scale(1.09) rotate(-4deg)}.actions{display:flex;justify-content:center;gap:6px;flex-wrap:wrap}.actions button{font-size:13px;padding:8px 10px}.tile.launch{border:1px dashed #83c9ff99;min-height:240px;color:#c7e6ff}.tile.launch .symbol{background:linear-gradient(145deg,#188eff,#1746be);color:white;font-size:46px}dialog{border:1px solid #85baff;border-radius:24px;width:min(92vw,480px);padding:24px;background:linear-gradient(145deg,#173b72,#0b2348);color:#edf7ff;box-shadow:0 24px 90px #0009}dialog::backdrop{background:#00112bb0;backdrop-filter:blur(5px)}label{display:block;margin:12px 0 5px}input,select{width:100%;padding:12px;border:1px solid #7eb9f4;border-radius:10px;background:#f1f8ff;color:#102d55}footer{text-align:center;margin:32px 0;font-size:13px;color:#b8d9ff}#notice{text-align:center;min-height:24px;color:#c5e8ff}small{color:#c0ddff}button:focus-visible{outline:3px solid #8ce4ff;outline-offset:3px}#error{color:#ffd2d2}@media(max-width:520px){main{padding:14px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tile{padding:9px}.launch{padding:8px;min-height:145px}.symbol{width:64px;height:64px;font-size:33px}.actions button{padding:6px;font-size:12px}.tile.launch{min-height:190px}nav button{padding:10px;font-size:14px}}@media(prefers-reduced-motion:reduce){*{transition:none!important;transform:none!important}}
-#editor{max-height:92vh;overflow:auto;width:min(94vw,680px)}#gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(82px,1fr));gap:8px;max-height:38vh;overflow:auto;margin:12px 0}.choice{position:relative;display:grid;gap:4px;min-width:0}.choice button{padding:6px}.choice img,.symbol img{width:100%;height:100%;object-fit:contain}.choice img{height:58px}.choice small{font-size:10px}.choice .star{position:absolute;top:0;right:0;padding:2px 5px;background:#173b72}.choice .selected{outline:2px solid #8ce4ff}#chosen{margin:10px 0}#library[hidden],#symbol[hidden]{display:none}#category{margin-top:8px}[hidden]{display:none!important}</style></head><body><section id="login" style="max-width:420px;margin:8vh auto;padding:24px" class="tile"><h2>TRUNG TÂM ỨNG DỤNG</h2><form id="loginForm"><label>Email</label><input id="email" type="email" required autocomplete="username"><label>Mật khẩu</label><input id="password" type="password" required autocomplete="current-password"><p><button class="primary">Đăng nhập</button> <button type="button" id="reset">Quên mật khẩu</button></p></form><p id="loginStatus" role="status">Đang kết nối…</p></section><main hidden><header><img src="icon-192.png" alt=""><h1>TRUNG TÂM ỨNG DỤNG</h1><p>Quản lý · Kết nối · Điều hành</p></header><nav aria-label="Cài đặt trung tâm"><details id="settingsMenu"><summary>⚙ Cài đặt</summary><div class="settings-panel"><button class="primary" id="add">✦ Tạo chức năng</button><button id="accounts" hidden>👥 Quản lý tài khoản</button><button id="install">📲 Cài ứng dụng</button><button id="sync">☁ Đồng bộ</button><button id="changePassword">🔑 Đổi mật khẩu</button><button id="logout">Đăng xuất</button><button id="migrate">Nhập dữ liệu cũ</button><button id="backup">💾 Sao lưu</button><button id="restore">🔄 Khôi phục</button><input type="file" id="file" accept=".json,application/json" hidden></div></details></nav><p id="notice" role="status"></p><div id="grid" class="grid"></div><footer>V2.4 SMART SECURITY · LIGHT BLUE GLASS 3D</footer></main><dialog id="editor"><form id="form"><h2 id="heading">Tạo chức năng</h2><label for="name">Tên chức năng</label><input id="name" required maxlength="100"><label for="url">Đường link ứng dụng</label><input id="url" type="url" required placeholder="https://script.google.com/..." maxlength="4000"><label>Thành viên được phép truy cập (ADMIN luôn có quyền)</label><div id="permissionsList"></div><p id="permissionStatus"></p><label for="symbol">Biểu tượng</label><select id="symbol" hidden></select><div id="chosen" class="symbol"></div><button type="button" id="pick">🖼 Chọn từ kho icon</button><div id="library" hidden><input id="query" placeholder="Tìm theo nhóm hoặc mã icon"><select id="category"></select><label><input type="checkbox" id="favOnly" style="width:auto"> Chỉ hiện yêu thích</label><div id="gallery"></div><label for="custom">Tải icon riêng (PNG, JPG, WebP)</label><input type="file" id="custom" accept="image/png,image/jpeg,image/webp"></div><p id="error" role="alert"></p><div class="actions"><button type="button" id="cancel">Hủy</button><button class="primary" type="submit">Lưu chức năng</button></div></form></dialog><script src="./icons.js"></script><dialog id="accountDialog"><h2>Quản lý tài khoản</h2><p>Cấp tài khoản, phân quyền, gửi email đặt lại mật khẩu và khóa thành viên tại đây. Xóa xác thực vĩnh viễn trong Firebase Console.</p><a href="https://console.firebase.google.com/project/trung-tam-ung-dung-36bbd/authentication/users" target="_blank" rel="noopener">Mở Firebase Authentication</a><button id="newMember" class="primary">＋ Cấp tài khoản</button><p id="accountStatus"></p><div id="accountList"></div><button id="accountClose">Đóng</button></dialog><dialog id="memberDialog"><form id="memberForm"><h2>Cấp tài khoản thành viên</h2><label>Email</label><input id="memberEmail" type="email" required><label>Mật khẩu khởi tạo</label><input id="memberPassword" type="text" minlength="8" required autocomplete="off"><button type="button" id="generatePassword">Tạo mật khẩu</button><p>Chọn chức năng được phép truy cập</p><div id="memberApps"></div><p id="memberStatus" role="status"></p><button type="button" id="memberClose">Đóng</button> <button class="primary" id="memberSave">Cấp tài khoản</button></form></dialog><style>#memberDialog{width:min(94vw,650px);max-height:90vh;overflow:auto}#memberApps label{display:flex;gap:8px;align-items:center}#memberApps input{width:auto}#accountDialog{width:min(94vw,760px);max-height:90vh;overflow:auto}#permissionsList,#accountList{max-height:40vh;overflow:auto}#permissionsList label{display:flex;align-items:center;gap:10px;overflow-wrap:anywhere}#permissionsList input{width:auto}#accountList section{padding:12px;border-bottom:1px solid #54769a;overflow-wrap:anywhere}#accountDialog a{color:#bce8ff}
+#editor{max-height:92vh;overflow:auto;width:min(94vw,680px)}#gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(82px,1fr));gap:8px;max-height:38vh;overflow:auto;margin:12px 0}.choice{position:relative;display:grid;gap:4px;min-width:0}.choice button{padding:6px}.choice img,.symbol img{width:100%;height:100%;object-fit:contain}.choice img{height:58px}.choice small{font-size:10px}.choice .star{position:absolute;top:0;right:0;padding:2px 5px;background:#173b72}.choice .selected{outline:2px solid #8ce4ff}#chosen{margin:10px 0}#library[hidden],#symbol[hidden]{display:none}#category{margin-top:8px}[hidden]{display:none!important}</style></head><body><section id="login" style="max-width:420px;margin:8vh auto;padding:24px" class="tile"><h2>TRUNG TÂM ỨNG DỤNG</h2><form id="loginForm"><label>Email</label><input id="email" type="email" required autocomplete="username"><label>Mật khẩu</label><input id="password" type="password" required autocomplete="current-password"><p><button class="primary">Đăng nhập</button> <button type="button" id="reset">Quên mật khẩu</button></p></form><p id="loginStatus" role="status">Đang kết nối…</p></section><main hidden><header><img src="icon-192.png" alt=""><h1>TRUNG TÂM ỨNG DỤNG</h1><p>Quản lý · Kết nối · Điều hành</p></header><nav aria-label="Cài đặt trung tâm"><details id="settingsMenu"><summary>⚙ Cài đặt</summary><div class="settings-panel"><button class="primary" id="add">✦ Tạo chức năng</button><button id="accounts" hidden>👥 Quản lý tài khoản</button><button id="install">📲 Cài ứng dụng</button><button id="sync">☁ Đồng bộ</button><button id="changePassword">🔑 Đổi mật khẩu</button><button id="logout">Đăng xuất</button><button id="migrate">Nhập dữ liệu cũ</button><button id="backup">💾 Sao lưu</button><button id="restore">🔄 Khôi phục</button><input type="file" id="file" accept=".json,application/json" hidden></div></details></nav><p id="notice" role="status"></p><div id="grid" class="grid"></div><footer>V2.4 SMART SECURITY · LIGHT BLUE GLASS 3D</footer></main><dialog id="editor"><form id="form"><h2 id="heading">Tạo chức năng</h2><label for="name">Tên chức năng</label><input id="name" required maxlength="100"><label for="url">Đường link ứng dụng</label><input id="url" type="url" required placeholder="https://script.google.com/..." maxlength="4000"><label>Thành viên được phép truy cập (ADMIN luôn có quyền)</label><div id="permissionsList"></div><p id="permissionStatus"></p><label for="symbol">Biểu tượng</label><select id="symbol" hidden></select><div id="chosen" class="symbol"></div><button type="button" id="pick">🖼 Chọn từ kho icon</button><div id="library" hidden><input id="query" placeholder="Tìm theo nhóm hoặc mã icon"><select id="category"></select><label><input type="checkbox" id="favOnly" style="width:auto"> Chỉ hiện yêu thích</label><div id="gallery"></div><label for="custom">Tải icon riêng (PNG, JPG, WebP)</label><input type="file" id="custom" accept="image/png,image/jpeg,image/webp"></div><p id="error" role="alert"></p><div class="actions"><button type="button" id="cancel">Hủy</button><button class="primary" type="submit">Lưu chức năng</button></div></form></dialog><script src="./icons.js"></script><dialog id="accountDialog"><h2>Quản lý tài khoản</h2><p>Cấp tài khoản, phân quyền, gửi email đặt lại mật khẩu và khóa thành viên tại đây. Xóa xác thực vĩnh viễn trong Firebase Console.</p><a href="https://console.firebase.google.com/project/trung-tam-ung-dung-36bbd/authentication/users" target="_blank" rel="noopener">Mở Firebase Authentication</a><button id="newMember" class="primary">＋ Cấp tài khoản</button><p id="accountStatus"></p><div id="accountList"></div><button id="accountClose">Đóng</button></dialog><dialog id="memberDialog"><form id="memberForm"><h2>Cấp tài khoản thành viên</h2><label for="memberEmail">Email</label><input id="memberEmail" type="email" required>
+<div id="memberDirectory">
+  <p>Chọn một email trong danh sách hoặc nhập trực tiếp ở ô trên.</p>
+  <fieldset id="directoryFields">
+    <legend>Danh sách email</legend>
+    <div id="directoryList"></div>
+    <label for="directoryEmail">Email cần thêm hoặc sửa</label>
+    <input id="directoryEmail" type="text" inputmode="email" maxlength="254">
+    <button type="button" id="directorySave">Thêm email</button>
+    <button type="button" id="directoryCancel" hidden>Hủy sửa</button>
+  </fieldset>
+  <p id="directoryStatus" role="status"></p>
+</div><label>Mật khẩu khởi tạo</label><input id="memberPassword" type="text" minlength="8" required autocomplete="off"><button type="button" id="generatePassword">Tạo mật khẩu</button><p>Chọn chức năng được phép truy cập</p><div id="memberApps"></div><p id="memberStatus" role="status"></p><button type="button" id="memberClose">Đóng</button> <button class="primary" id="memberSave">Cấp tài khoản</button></form></dialog><style>#directoryFields{margin:0;padding:10px;border:1px solid #a8c7df;border-radius:12px;min-width:0}
+#directoryList{max-height:230px;overflow:auto}
+#directoryList div{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:5px 0}
+#directoryList label{display:flex;align-items:center;gap:8px;flex:1 1 180px;margin:0;overflow-wrap:anywhere}
+#directoryList input{width:auto;flex:none}
+#memberDialog{width:min(94vw,650px);max-height:90vh;overflow:auto}#memberApps label{display:flex;gap:8px;align-items:center}#memberApps input{width:auto}#accountDialog{width:min(94vw,760px);max-height:90vh;overflow:auto}#permissionsList,#accountList{max-height:40vh;overflow:auto}#permissionsList label{display:flex;align-items:center;gap:10px;overflow-wrap:anywhere}#permissionsList input{width:auto}#accountList section{padding:12px;border-bottom:1px solid #54769a;overflow-wrap:anywhere}#accountDialog a{color:#bce8ff}
 /* LIGHT BLUE GLASS — presentation only */
 body{color:#102c48;background:radial-gradient(ellipse at 85% 0%,#c8e6fa 0,transparent 52%),linear-gradient(145deg,#edf6fd,#e5f1fb 65%,#eaf4fc) fixed}
 main{max-width:1600px;padding:32px clamp(16px,3.4vw,54px)}
@@ -21,7 +38,7 @@ dialog{background:linear-gradient(145deg,#f9fcff,#e1effb);color:#102c48;border-c
 </style><dialog id="passwordDialog"><form id="passwordForm"><h2>Đổi mật khẩu</h2><p id="passwordHint"></p><label for="oldPw">Mật khẩu hiện tại</label><input id="oldPw" type="password" autocomplete="current-password" required><label for="newPw">Mật khẩu mới</label><input id="newPw" type="password" autocomplete="new-password" required minlength="8"><label for="confirmPw">Xác nhận mật khẩu mới</label><input id="confirmPw" type="password" autocomplete="new-password" required><label><input id="showPw" type="checkbox" style="width:auto"> Hiển thị mật khẩu</label><p><small>Ít nhất 8 ký tự, có chữ hoa, chữ thường và số.</small></p><p id="pwStatus" role="status"></p><button type="button" id="pwCancel">Hủy</button> <button type="submit" class="primary" id="pwSave">Lưu mật khẩu mới</button></form></dialog><script type="module">
 import {initializeApp} from "https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js";
 import {getAuth,signInWithEmailAndPassword,onAuthStateChanged,signOut,sendPasswordResetEmail,createUserWithEmailAndPassword,initializeAuth,inMemoryPersistence,deleteUser,EmailAuthProvider,reauthenticateWithCredential,updatePassword} from "https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js";
-import {getFirestore,collection,doc,onSnapshot,query,where,writeBatch,getDocsFromServer,updateDoc,getDocFromServer,arrayUnion,arrayRemove} from "https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js";
+import {getFirestore,collection,doc,onSnapshot,query,where,writeBatch,getDocsFromServer,updateDoc,getDocFromServer,arrayUnion,arrayRemove,runTransaction} from "https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js";
 const app=initializeApp({apiKey:"AIzaSyByzvP8uQWUMUwab8NnzFGbqC9VdNGmNOo",authDomain:"trung-tam-ung-dung-36bbd.firebaseapp.com",projectId:"trung-tam-ung-dung-36bbd",storageBucket:"trung-tam-ung-dung-36bbd.firebasestorage.app",messagingSenderId:"13363398524",appId:"1:13363398524:web:ee2bb0bd3cfad58963c6f9"});
 const auth=getAuth(app),db=getFirestore(app);const provisionAuth=initializeAuth(initializeApp(app.options,"provisioning"),{persistence:inMemoryPersistence});let admin=false,ready=false,busy=false,uid=null,stopUser,stopApps,stopSettings,epoch=0;
 const $=id=>document.getElementById(id), KEY='center-app-v1', icons=['📋','🎓','👥','📊','📁','📚','📅','🧠','🏆','🌱','💻','⚙️','📝','🗂️','📈','🔬','🎨','🎯','🚀','🏫','🧪','🗓️','📣','💡','🛡️','🌐','📷','🎬','🧩','💼','❤️','🤖','📌','🔗','📖','🧭'];let items,editing=-1,installPrompt;
@@ -62,10 +79,144 @@ $('accounts').onclick=()=>{if(!admin||!ready)return;$('accountDialog').showModal
 async function refreshAccounts(){const session=epoch;const list=$('accountList');list.replaceChildren();$('accountStatus').textContent='Đang tải…';try{const users=await listUsers();if(session!==epoch||!admin)return;for(const u of users){const row=document.createElement('section'),name=document.createElement('strong'),info=document.createElement('p');name.textContent=u.email||u.id;info.textContent=(u.role||'Chưa có vai trò')+' · '+(u.active===true?'Hoạt động':'Đã khóa');row.append(name,info);if(u.role!=='ADMIN'){const b=button(u.active===true?'Khóa':'Mở khóa',async()=>{if(!admin||session!==epoch||!confirm('Thay đổi quyền truy cập của '+(u.email||u.id)+'?'))return;b.disabled=true;try{await updateDoc(doc(db,'users',u.id),{active:u.active!==true});await refreshAccounts()}catch(e){$('accountStatus').textContent=e.message;b.disabled=false}});row.append(b,button('Gửi email reset',async()=>{if(!admin||session!==epoch||!confirm('Gửi email đặt lại mật khẩu cho '+u.email+'?'))return;try{await sendPasswordResetEmail(auth,u.email);$('accountStatus').textContent='Đã yêu cầu gửi email đặt lại mật khẩu.'}catch(e){$('accountStatus').textContent=e.code||e.message}}),button('Phân quyền',()=>openMember(u)))}list.append(row)}$('accountStatus').textContent=users.length+' tài khoản có hồ sơ quyền.'}catch(e){$('accountStatus').textContent='Không tải được tài khoản: '+e.message}}
 
 let memberTarget=null, provisioning=false;
+const emailDirectory = collection(db, 'memberEmails');
+let stopEmailDirectory, directoryEditing = null, directoryBusy = false;
+
+function resetEmailEditor() {
+  directoryEditing = null;
+  $('directoryEmail').value = '';
+  $('directorySave').textContent = 'Thêm email';
+  $('directoryCancel').hidden = true;
+}
+
+function syncEmailTicks() {
+  const email = $('memberEmail').value.trim().toLowerCase();
+  for (const tick of $('directoryList').querySelectorAll('input[type=checkbox]')) {
+    tick.checked = tick.value === email;
+  }
+}
+
+function showEmailDirectory() {
+  const session = epoch;
+  resetEmailEditor();
+  $('directoryFields').disabled = true;
+  $('directoryList').replaceChildren();
+  $('directoryStatus').textContent = 'Đang tải danh sách email…';
+  stopEmailDirectory = onSnapshot(emailDirectory, {includeMetadataChanges:true}, snapshot => {
+    if (session !== epoch || !$('memberDialog').open || memberTarget) return;
+    if (snapshot.metadata.fromCache) return;
+    $('directoryFields').disabled = directoryBusy;
+    if (!directoryBusy) {
+      $('directoryStatus').textContent = snapshot.empty ? 'Danh sách chưa có email.' : '';
+    }
+    const records = snapshot.docs.sort((a, b) => a.data().email.localeCompare(b.data().email));
+    $('directoryList').replaceChildren();
+    for (const record of records) {
+      const email = record.data().email;
+      const row = document.createElement('div');
+      const label = document.createElement('label');
+      const tick = document.createElement('input');
+      tick.type = 'checkbox';
+      tick.value = email;
+      tick.onchange = () => {
+        $('memberEmail').value = tick.checked ? email : '';
+        syncEmailTicks();
+      };
+      label.append(tick, document.createTextNode(email));
+      row.append(label, button('Sửa', () => {
+        directoryEditing = record;
+        $('directoryEmail').value = email;
+        $('directorySave').textContent = 'Lưu email';
+        $('directoryCancel').hidden = false;
+        $('directoryEmail').focus();
+      }, 'Sửa ' + email), button('Xóa', () => {
+        if (confirm('Xóa ' + email + ' khỏi danh sách email?')) {
+          changeDirectory(record, null);
+        }
+      }, 'Xóa ' + email));
+      $('directoryList').append(row);
+    }
+    syncEmailTicks();
+  }, error => {
+    if (session !== epoch || !$('memberDialog').open) return;
+    $('directoryFields').disabled = true;
+    $('directoryList').replaceChildren();
+    $('directoryStatus').textContent = 'Không tải được danh sách email (' + error.code + ').';
+  });
+}
+
+async function changeDirectory(previous, email) {
+  if (!admin || !ready || memberTarget || directoryBusy || provisioning) return;
+  const session = epoch;
+  directoryBusy = true;
+  $('directoryFields').disabled = true;
+  $('directoryStatus').textContent = 'Đang lưu danh sách…';
+  try {
+    const next = email ? doc(emailDirectory, encodeURIComponent(email)) : null;
+    await runTransaction(db, async transaction => {
+      if (previous && !(await transaction.get(previous.ref)).exists()) {
+        throw Error('Email này đã được thay đổi. Hãy chọn lại trong danh sách.');
+      }
+      if (next && next.path === previous?.ref.path) return;
+      if (next && (await transaction.get(next)).exists()) {
+        throw Error('Email đã có trong danh sách.');
+      }
+      if (previous) transaction.delete(previous.ref);
+      if (next) transaction.set(next, {email});
+    });
+    if (session !== epoch || !$('memberDialog').open) return;
+    if ($('memberEmail').value.trim().toLowerCase() === previous?.data().email) {
+      $('memberEmail').value = email || '';
+    }
+    if (email || directoryEditing?.id === previous?.id) resetEmailEditor();
+    syncEmailTicks();
+    $('directoryStatus').textContent = email ? 'Đã lưu email.' : 'Đã xóa email khỏi danh sách.';
+  } catch (error) {
+    if (session === epoch && $('memberDialog').open) {
+      $('directoryStatus').textContent = 'Không lưu được danh sách. ' + (error.code || error.message);
+    }
+  } finally {
+    directoryBusy = false;
+    if (session === epoch && $('memberDialog').open) $('directoryFields').disabled = false;
+  }
+}
+
+$('memberEmail').addEventListener('input', syncEmailTicks);
+$('directoryCancel').onclick = resetEmailEditor;
+$('directorySave').onclick = () => {
+  const input = $('directoryEmail');
+  const email = input.value.trim().toLowerCase();
+  if (!email) {
+    $('directoryStatus').textContent = 'Nhập email cần lưu.';
+    input.focus();
+    return;
+  }
+  const emailCheck = $('memberEmail').cloneNode();
+  emailCheck.value = email;
+  if (!emailCheck.checkValidity()) {
+    $('directoryStatus').textContent = 'Nhập địa chỉ email hợp lệ.';
+    input.focus();
+    return;
+  }
+  changeDirectory(directoryEditing, email);
+};
+$('directoryEmail').addEventListener('keydown', event => {
+  if (event.key === 'Enter') {
+    event.preventDefault();
+    $('directorySave').click();
+  }
+});
+$('memberDialog').addEventListener('close', () => {
+  stopEmailDirectory?.();
+  stopEmailDirectory = null;
+  $('directoryList').replaceChildren();
+  resetEmailEditor();
+});
+
 function randomPassword(){const a=crypto.getRandomValues(new Uint8Array(18));return 'Aa9!'+Array.from(a,x=>x.toString(16).padStart(2,'0')).join('').slice(0,12)}
-function openMember(u=null){if(!admin||!ready||provisioning)return;memberTarget=u;$('memberSave').disabled=false;$('memberEmail').value=u?.email||'';$('memberEmail').readOnly=!!u;$('memberPassword').value=u?'':randomPassword();$('memberPassword').required=!u;$('memberPassword').hidden=!!u;$('generatePassword').hidden=!!u;$('memberSave').textContent=u?'Lưu phân quyền':'Cấp tài khoản';$('memberStatus').textContent='';const list=$('memberApps');list.replaceChildren();for(const x of items){const l=document.createElement('label'),c=document.createElement('input');c.type='checkbox';c.value=x.id;c.checked=!!u&&x.allowedUids.includes(u.id);l.append(c,document.createTextNode(x.name));list.append(l)}$('memberDialog').showModal()}
-$('newMember').onclick=()=>openMember();$('generatePassword').onclick=()=>{$('memberPassword').value=randomPassword()};$('memberClose').onclick=()=>{if(!provisioning){$('memberPassword').value='';$('memberDialog').close()}};$('memberDialog').addEventListener('cancel',e=>{if(provisioning)e.preventDefault();else $('memberPassword').value=''});
-$('memberForm').onsubmit=async e=>{e.preventDefault();if(!admin||!ready||provisioning)return;provisioning=true;$('memberSave').disabled=true;const session=epoch,target=memberTarget,email=$('memberEmail').value.trim().toLowerCase(),password=$('memberPassword').value,selected=new Set([...$('memberApps').querySelectorAll('input:checked')].map(c=>c.value));let created=null,committed=false;try{if(items.length>499)throw Error('Tối đa 499 chức năng cho mỗi lần cấp quyền.');$('memberStatus').textContent='Đang xử lý…';if(!target){const users=await listUsers();if(users.some(u=>String(u.email).toLowerCase()===email))throw Error('Email đã có hồ sơ. Hãy dùng Phân quyền.');created=(await createUserWithEmailAndPassword(provisionAuth,email,password)).user;}if(session!==epoch||!admin)throw Error('Phiên quản trị đã thay đổi.');const id=target?.id||created.uid,b=writeBatch(db);if(!target)b.set(doc(db,'users',id),{email,role:'MEMBER',active:true,mustChangePassword:true});for(const x of items){const want=selected.has(x.id),had=x.allowedUids.includes(id);if(want!==had)b.update(doc(db,'apps',x.id),{allowedUids:want?arrayUnion(id):arrayRemove(id)})}await b.commit();committed=true;$('memberStatus').textContent=target?'Đã lưu phân quyền.':'Đã cấp tài khoản. Hãy bàn giao mật khẩu an toàn trước khi đóng.';$('memberSave').disabled=true;await refreshAccounts();}catch(err){let msg=err.code||err.message;if(created&&!committed){try{const check=await getDocFromServer(doc(db,'users',created.uid));if(!check.exists()){await deleteUser(created);msg+=' — đã thu hồi tài khoản tạo dở.'}else msg+=' — hồ sơ đã tồn tại, kiểm tra danh sách trước khi thử lại.'}catch{msg+=' — kiểm tra tài khoản tạo dở trong Firebase Console trước khi thử lại.'}}$('memberStatus').textContent=msg;}finally{await signOut(provisionAuth).catch(()=>{});provisioning=false;$('memberSave').disabled=committed;}};
+function openMember(u=null){if(!admin||!ready||provisioning)return;memberTarget=u;$('memberDirectory').hidden=!!u;$('memberSave').disabled=false;$('memberEmail').value=u?.email||'';$('memberEmail').readOnly=!!u;$('memberPassword').value=u?'':randomPassword();$('memberPassword').required=!u;$('memberPassword').hidden=!!u;$('generatePassword').hidden=!!u;$('memberSave').textContent=u?'Lưu phân quyền':'Cấp tài khoản';$('memberStatus').textContent='';const list=$('memberApps');list.replaceChildren();for(const x of items){const l=document.createElement('label'),c=document.createElement('input');c.type='checkbox';c.value=x.id;c.checked=!!u&&x.allowedUids.includes(u.id);l.append(c,document.createTextNode(x.name));list.append(l)}$('memberDialog').showModal();if(!u)showEmailDirectory()}
+$('newMember').onclick=()=>openMember();$('generatePassword').onclick=()=>{$('memberPassword').value=randomPassword()};$('memberClose').onclick=()=>{if(!provisioning&&!directoryBusy){$('memberPassword').value='';$('memberDialog').close()}};$('memberDialog').addEventListener('cancel',e=>{if(provisioning||directoryBusy)e.preventDefault();else $('memberPassword').value=''});
+$('memberForm').onsubmit=async e=>{e.preventDefault();if(!admin||!ready||provisioning||directoryBusy)return;provisioning=true;$('memberSave').disabled=true;const session=epoch,target=memberTarget,email=$('memberEmail').value.trim().toLowerCase(),password=$('memberPassword').value,selected=new Set([...$('memberApps').querySelectorAll('input:checked')].map(c=>c.value));let created=null,committed=false;try{if(items.length>499)throw Error('Tối đa 499 chức năng cho mỗi lần cấp quyền.');$('memberStatus').textContent='Đang xử lý…';if(!target){const users=await listUsers();if(users.some(u=>String(u.email).toLowerCase()===email))throw Error('Email đã có hồ sơ. Hãy dùng Phân quyền.');created=(await createUserWithEmailAndPassword(provisionAuth,email,password)).user;}if(session!==epoch||!admin)throw Error('Phiên quản trị đã thay đổi.');const id=target?.id||created.uid,b=writeBatch(db);if(!target)b.set(doc(db,'users',id),{email,role:'MEMBER',active:true,mustChangePassword:true});for(const x of items){const want=selected.has(x.id),had=x.allowedUids.includes(id);if(want!==had)b.update(doc(db,'apps',x.id),{allowedUids:want?arrayUnion(id):arrayRemove(id)})}await b.commit();committed=true;$('memberStatus').textContent=target?'Đã lưu phân quyền.':'Đã cấp tài khoản. Hãy bàn giao mật khẩu an toàn trước khi đóng.';$('memberSave').disabled=true;await refreshAccounts();}catch(err){let msg=err.code||err.message;if(created&&!committed){try{const check=await getDocFromServer(doc(db,'users',created.uid));if(!check.exists()){await deleteUser(created);msg+=' — đã thu hồi tài khoản tạo dở.'}else msg+=' — hồ sơ đã tồn tại, kiểm tra danh sách trước khi thử lại.'}catch{msg+=' — kiểm tra tài khoản tạo dở trong Firebase Console trước khi thử lại.'}}$('memberStatus').textContent=msg;}finally{await signOut(provisionAuth).catch(()=>{});provisioning=false;$('memberSave').disabled=committed;}};
 
 let pwRequired=false,pwBusy=false;
 function openPassword(required=false){if(!auth.currentUser||pwBusy)return;pwRequired=required;$('passwordForm').reset();$('showPw').onchange();$('pwStatus').textContent='';$('passwordHint').textContent=required?'Lần đăng nhập đầu tiên: hãy đặt mật khẩu cá nhân.':'Đổi mật khẩu cho tài khoản đang đăng nhập.';$('pwCancel').textContent=required?'Đăng xuất':'Hủy';$('passwordDialog').showModal()}
